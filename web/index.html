@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knapsack · A context compiler</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <rect x="4" y="6" width="24" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <rect x="7" y="9" width="9" height="8" fill="#3987e5"/><rect x="18" y="9" width="7" height="5" fill="#fab219"/>
+      <rect x="18" y="16" width="7" height="7" fill="#2fb344"/><rect x="7" y="19" width="9" height="4" fill="#a78bfa"/>
+    </svg>
+    <div>
+      <div class="name">Knapsack</div>
+      <div class="tag">A context compiler: choose exactly which files, docs, notes and tool schemas fit in a token budget, and say why</div>
+    </div>
+  </div>
+  <div class="actions"><span id="wschip" class="chip"></span></div>
+</header>
+<main>
+  <nav class="tabs" id="tabs">
+    <button data-tab="xray" class="active">Context X-ray</button>
+    <button data-tab="ab">A/B benchmark</button>
+    <button data-tab="corpus">Corpus</button>
+    <button data-tab="how">How it works</button>
+  </nav>
+  <div id="view"></div>
+</main>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
